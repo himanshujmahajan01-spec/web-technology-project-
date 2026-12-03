@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Camp Registration Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== PART 1: PAGE LAYOUT + HOME PAGE ===== -->
+
+<div class="header"><h1>Health Camp Registration Portal</h1></div>
+<div class="menu">
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('list')">All Camps</a>
+<a onclick="showPage('cats')">Camp Categories</a>
+<a onclick="showPage('contact')">Contact Us</a>
+</div>
+
+<!-- HOME PAGE -->
+<div class="page show" id="home">
+<div class="banner">
+<h2 id="bannerTitle"></h2>
+<p id="bannerText"></p>
+<button onclick="showPage('list')">View Camps</button>
+<button onclick="nextSlide()">Next &gt;</button>
+</div>
+
+<h2>Upcoming Health Camps</h2>
+<div class="row" id="homeCamps"></div>
+
+<h2>Featured Medical Services</h2>
+<div class="row">
+<div class="box">Eye Check-up</div><div class="box">Dental Care</div><div class="box">Blood Donation</div><div class="box">Heart Check-up</div>
+</div>
+
+<h2>Health Awareness</h2>
+<div class="box">Diabetes is increasing in India. Get your sugar tested once a year.</div>
+<div class="box">High blood pressure often has no symptoms. Check it regularly.</div>
+
+<h2>Health Tips &amp; Articles</h2>
+<ul>
+<li>Drink 8 glasses of water every day.</li>
+<li>Walk for at least 30 minutes daily.</li>
+<li>Sleep 7 to 8 hours at night.</li>
+<li>Eat fruits and green vegetables.</li>
+</ul>
+
+<h2>Camp Highlights</h2>
+<div class="row">
+<div class="box"><b>85</b><br>Camps completed</div>
+<div class="box"><b>12,000+</b><br>People checked</div>
+<div class="box"><b>3,000</b><br>Blood units donated</div>
+</div>
+
+<h2>Photo Gallery</h2>
+<div class="pics">
+<div style="background:#1a5fb4">Eye camp, Pune</div><div style="background:#c64600">Blood donation, Nashik</div><div style="background:#26a269">Dental camp</div><div style="background:#813d9c">Women's health camp</div><div style="background:#a51d2d">Heart check-up</div>
+</div>
+
+<h2>Testimonials</h2>
+<div class="box">"The camp was very well organised. The doctors were kind." - Sunanda, Pune</div>
+<div class="box">"I registered online and did not have to stand in a queue." - Amit, Nashik</div>
+</div>
+
+<!-- OTHER PAGES (filled by other parts) -->
+
+<!-- PART 2 fills this -->
+<div class="page" id="list">
+<h2>Health Camps</h2>
+<div class="filters">
+<div><label>Search</label><input id="fSearch" placeholder="Camp name"></div>
+<div><label>City</label><select id="fCity"><option value="">All</option><option>Pune</option><option>Nashik</option><option>Mumbai</option></select></div>
+<div><label>Date</label><input type="date" id="fDate"></div>
+<div><label>Camp Type</label><select id="fType"></select></div>
+<div><label>Organizer</label><select id="fOrg"></select></div>
+<div><label>Show</label><select id="fStatus"><option value="">All camps</option><option value="up">Upcoming camps</option><option value="done">Completed camps</option></select></div>
+</div>
+<p><button onclick="showList()">Search</button> <button onclick="resetFilters()">Reset</button></p>
+<p id="count"></p>
+<div class="row" id="campList"></div>
+</div>
+
+<!-- PART 3 fills these two -->
+<div class="page" id="details"></div>
+<div class="page" id="cats">
+<h2>Camp Categories</h2>
+<div class="row" id="catList"></div>
+</div>
+
+<!-- PART 4 fills this -->
+<div class="page" id="register"></div>
+
+<div class="page" id="contact">
+<h2>Contact Information</h2>
+<div class="box">
+Address: Health Camp Office, Karve Road, Pune - 411004<br>
+Phone: 020-5550-1234<br>
+Email: healthcamp@example.com
+</div>
+<p>Social Media: Facebook | Instagram | Twitter | YouTube</p>
+</div>
+
+<div class="footer">
+&copy; 2026 Health Camp Registration Portal. Project work, all data is sample data.<br>
+Follow us: Facebook | Instagram | Twitter | YouTube
+</div>
+
+<!-- JavaScript files (order is important) -->
+<script src="data.js"></script>
+<script src="home.js"></script>
+<script src="list.js"></script>
+<script src="details.js"></script>
+<script src="register.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

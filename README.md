@@ -45,7 +45,7 @@ A website that helps people find health camps run by hospitals and NGOs and regi
 | 1 | Rutuja | Home page and layout | `index.html`, `home.js` |
 | 2 | Yashwant | Camp listing and filters | `list.js` |
 | 3 | Himanshu | Camp details and categories | `details.js` |
-| 4 | Tanushree | Online registration | `register.js` |
+| 4 | Tanuja | Online registration | `register.js` |
 | 5 | Harsh | Data, design and common functions | `data.js`, `style.css`, `main.js` |
 
 ## How to run

@@ -2,7 +2,7 @@
 
 A website that helps people find health camps run by hospitals and NGOs and register for them online. Many people miss these camps because they don't hear about them, and paper registration causes long queues. This project puts camp information and registration in one place.
 
-**Live website:** https://YOUR-USERNAME.github.io/health-camp-registration-portal/
+**Live website:** https://tranquil-lily-62b6d4.netlify.app/
 
 ## Features
 - **Home page:** banner slider, upcoming camps, featured services, health awareness, tips, camp highlights, photo gallery, testimonials, contact details and social links.
